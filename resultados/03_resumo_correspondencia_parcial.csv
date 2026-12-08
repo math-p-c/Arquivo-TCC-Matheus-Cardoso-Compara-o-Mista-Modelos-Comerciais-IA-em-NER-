@@ -1,0 +1,6 @@
+Modelo,TP_Exato_Med,Ganho_Parcial_Med,TP_Total_Med,Prec_Parcial,Rec_Parcial,F1_Parcial,F1_Parcial_DP
+Mistral,46.1,21.6,67.7,33.97,56.72,41.52,8.89
+Qwen,41.5,12.0,53.5,39.88,43.97,41.32,9.92
+Gemini,58.1,22.2,80.3,29.12,67.62,40.04,8.84
+DeepSeek,48.7,22.5,71.2,30.5,59.81,39.19,10.13
+GPT,56.8,28.3,85.1,25.4,71.08,36.87,9.52

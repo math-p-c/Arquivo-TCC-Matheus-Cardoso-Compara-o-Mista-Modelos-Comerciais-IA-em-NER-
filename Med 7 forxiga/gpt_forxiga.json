@@ -1,0 +1,1272 @@
+{
+  "entidades": [
+    {
+      "entidade": "FORXIGA",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dapagliflozina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "AstraZeneca do Brasil Ltda",
+      "categoria": "ORGANIZACAO"
+    },
+    {
+      "entidade": "Comprimidos revestidos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "5 mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "10 mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "30 comprimidos",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "14 ou 30 comprimidos",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "USO ORAL",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "USO ADULTO",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "6,15 mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "dapagliflozina propanodiol",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "12,30 mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "celulose microcristalina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "lactose",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "crospovidona",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dióxido de silício",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "estearato de magnésio",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "álcool polivinílico",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dióxido de titânio",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "macrogol",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "talco",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "óxido de ferro amarelo",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "medicamento",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Monoterapia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dieta",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "exercícios",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "controle glicêmico",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "açúcar no sangue",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "pacientes",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "diabetes mellitus tipo 2",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "metformina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "tiazolidinediona",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "pioglitazona",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "sulfonilureia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "glipizida",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "inibidor da DPP4",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "sitagliptina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "saxagliptina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "insulina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "medicações antidiabéticas orais",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "terapia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dapagliflozina e metformina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "insuficiência cardíaca",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "coração",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "morte cardiovascular",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "nefropatia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "doença dos rins",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "pacientes adultos",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "diabetes tipo 1",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "cetoacidose diabética",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "cotransportador sódio-glicose 2",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "SGLT2",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "proteína",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "glicose",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "açúcar",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "rim",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "urina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "uma semana",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "hipersensibilidade",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "alergia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "componentes do medicamento",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "médico",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "condições médicas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "pessoas",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "corpos cetônicos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "sangue",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "pH",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "organismo",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "problemas renais graves",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "infecções do trato urinário",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "bexiga",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "rins",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "tubos que transportam a urina",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "insuficiência renal",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "taxa de filtração glomerular",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "pacientes diabéticos",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "doença renal em fase final",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "náuseas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "vômito",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dor abdominal",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "malestar",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "falta de ar",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Fasciíte necrosante do períneo",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Gangrena de Fournier",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "infecção",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "área genital",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "período pós-comercialização",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "sintomas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "sensibilidade",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "vermelhidão",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "inchaço",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "febre",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "mal-estar",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "hipoglicemia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Insulina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "secretagogos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "glibenclamida",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "gliclazida",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "glimepirida",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "pâncreas",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "dose",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "Uso na gravidez",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "segundo e terceiro trimestres de gravidez",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "mulheres grávidas",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "cirurgiãodentista",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "Uso durante a amamentação",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "mulheres que estejam amamentando",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "leite materno",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Uso pediátrico",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "pacientes pediátricos",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "Uso em idosos",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "idade",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "Interação com medicamentos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "indivíduos sadios",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "farmacocinética",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "voglibose",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "hidroclorotiazida",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "bumetanida",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "valsartana",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "sinvastatina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "rifampicina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "ácido mefenâmico",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "24 horas",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "digoxina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "varfarina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "vitaminas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "suplementos naturais",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "farmacêutico",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "medicamentos catiônicos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "amilorida",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "morfina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "procainamida",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "quinidina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "quinina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "ranitidina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "triantereno",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "trimetoprima",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "vancomicina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "sódio",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "fumo",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "produtos à base de plantas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "álcool",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "veículos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "máquinas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "temperatura ambiente",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "15º",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "30ºC",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "Número de lote",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "datas de fabricação e validade",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "prazo de validade",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "embalagem original",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Características físicas e organolépticas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "amarelos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "biconvexos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "redondos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "5",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "1427",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "formato de losangos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "10",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "1428",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "aspecto do medicamento",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "crianças",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "Diabetes mellitus tipo 2",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Monoterapia e terapia de combinação",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "10 mg uma vez ao dia",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "terapia antidiabética oral",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "terapia dupla com metformina e insulina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "terapia tripla com insulina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "terapia de combinação inicial",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "metformina 500 mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "500 mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "avaliação do médico",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "Insuficiência cardíaca",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "DAPA-HF",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "refeições",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "função renal",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "glicemia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "insuficiência hepática",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "leve",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "moderada",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "grave",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "adolescentes",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "Pacientes idosos",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "vias não recomendadas",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "via oral",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "Pacientes mais velhos",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "funcionamento dos rins",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "tratamento",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "horários",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "duração do tratamento",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "dose seguinte",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "duas doses",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "estudos clínicos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "reações adversas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "muito comum",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "10 %",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "comum",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "1 %",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "incomum",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "0,1 %",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "rara",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "0,01 %",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "muito rara",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "não conhecida",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Sistema de órgãos",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "Infecções e infestações",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Infecção Genitala",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "infecção da região genital",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "fungos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Infecção no trato urinário",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "cistite",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "infecção dos rins",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "uretra",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "próstata",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "Alterações na musculatura esquelética e tecidos conectivos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Dor nas costas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Transtornos urinários renais",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Polaciúria",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Poliúria",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "aumento da produção de urina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Distúrbios do metabolismo e nutrição",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "produção de ácidos sanguíneos em excesso",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Distúrbios da pele e dos tecidos subcutâneos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Erupção cutânea",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "coceira na pele",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "13 estudos",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "placebo",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "3 estudos de monoterapia",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "1 estudo de combinação inicial com metformina",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "2 de adição à metformina",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "2 de adição à insulina",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "1 de adição à pioglitazona",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "1 de adição à sitagliptina",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "1 de adição à glimepirida",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "2 estudos com combinação de adição de terapia",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "infecções vulvovaginais",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "candidíase",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "infecção do trato geniturinário",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "pielonefrite",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "trigonite",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "uretrite",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "prostatite",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "estudo de desfechos cardiovasculares",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Dapagliflozina N = 5936",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "N = 5936",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "Controle, N = 3403",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "N = 3403",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "1,4 %",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "DECLARЕ",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "17160 pacientes",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "17160",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "1 versus 5",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "dor de cabeça",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "nasofaringite",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "inflamação da mucosa interna do nariz e faringe",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "diarreia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "mau funcionamento dos rins",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "creatinina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "diminuição da taxa de filtração glomerular",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "infecção micótica vulvovaginal",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "fraturas ósseas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "problemas renais",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "desidratação",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "hipovolemia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "diminuição do volume sanguíneo",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "hipotensão",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "pressão baixa",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "infecções genitais",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "câncer de bexiga",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "câncer de mama",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "hematócrito",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "glóbulos vermelhos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "volume total do sangue",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "fósforo",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "lipídeos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "colesterol total",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "triglicérides",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "colesterol HDL",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "colesterol LDL",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "nova indicação terapêutica",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "eventos adversos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "superdosagem",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "doses de FORXIGA maiores que as recomendadas",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "eletrólitos séricos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "sódio e potássio",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "exames laboratoriais",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "estado clínico do paciente",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "hemodiálise",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "socorro médico",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "0800 722 6001",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "MS - 1.1618.0259",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "Farm. Resp.",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "Mauricio Rivas Marante",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "CRF-SP nº 28.847",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "AstraZeneca Pharmaceuticals LP",
+      "categoria": "ORGANIZACAO"
+    },
+    {
+      "entidade": "Mount Vernon",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "Indiana",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "Estados Unidos",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "Bristol-Myers Squibb S.r.L.",
+      "categoria": "ORGANIZACAO"
+    },
+    {
+      "entidade": "Anagni",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "Frosinone",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "Itália",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "Rod. Raposo Tavares",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "km 26,9",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "Cotia",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "SP",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "CEP 06707-000",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "CNPJ 60.318.797/0001-00",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "Newark",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "Delaware",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "VENDA SOB PRESCRIÇÃO MÉDICA",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "AstraZeneca",
+      "categoria": "ORGANIZACAO"
+    },
+    {
+      "entidade": "FRX027",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "ANVISA",
+      "categoria": "ORGANIZACAO"
+    },
+    {
+      "entidade": "27/07/2020",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "2020",
+      "categoria": "TEMPO"
+    }
+  ]
+}

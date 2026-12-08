@@ -1,0 +1,16 @@
+Tipo_Erro,Modelo,Bula,Extraido_IA,Gabarito_Real
+Categoria Errada,DeepSeek,tamiflu,28/09/2020 [VALOR],28/09/2020 [TEMPO]
+Categoria Errada,GPT,atorvastatina_calcica,6 [VALOR],6 [TEMPO]
+Categoria Errada,Mistral,tamiflu,www.roche.com.br [VALOR],www.roche.com.br [LOCAL]
+Fronteira Sintática,Gemini,reuquinol,hidroxicloroquina base [COISA],hidroxicloroquina [COISA]
+Fronteira Sintática,Mistral,tamiflu,entre 10 e 30 ml/min [VALOR],10 e 30 ml/min [VALOR]
+Fronteira Sintática,DeepSeek,ivermectina,tabela 1 [COISA],1 [VALOR]
+Possível Alucinação,GPT,xarelto,insuficiência renal moderada [COISA],(Ausente no texto da bula)
+Possível Alucinação,DeepSeek,ivermectina,edema membros [COISA],(Ausente no texto da bula)
+Possível Alucinação,Gemini,reuquinol,[www.apsen.com](https://www.apsen.com).br [ORGANIZACAO],(Ausente no texto da bula)
+Ruído / Fora de Escopo,GPT,tamiflu,sabor amargo [COISA],(Não anotado no gabarito)
+Ruído / Fora de Escopo,DeepSeek,atorvastatina_calcica,erupções em forma de bolha na pele [COISA],(Não anotado no gabarito)
+Ruído / Fora de Escopo,Gemini,xarelto,condições graves em seu coração e em seus vasos sanguíneos [COISA],(Não anotado no gabarito)
+Omissão Pura,GPT,saxenda,(Não extraído),fernandes crf/pr [ORGANIZACAO]
+Omissão Pura,DeepSeek,xarelto,(Não extraído),anti-inflamatórios [COISA]
+Omissão Pura,Qwen,ivermectina,(Não extraído),maior ou igual a 80 [VALOR]

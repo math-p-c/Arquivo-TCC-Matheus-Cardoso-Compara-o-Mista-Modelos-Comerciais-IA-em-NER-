@@ -1,0 +1,11 @@
+Modelo_A,Modelo_B,Diferenca_Media_pp,Estatistica_W,p_valor_Original,Observacao,p_valor_Holm,Significativo_005
+Qwen,Gemini,3.25,13.0,0.1602,Calculado,0.8008,Não
+Qwen,Mistral,3.54,11.0,0.1055,Calculado,0.6328,Não
+Qwen,DeepSeek,5.14,8.0,0.0488,Calculado,0.3418,Não
+Qwen,GPT,7.25,1.0,0.0039,Calculado,0.0391,Sim
+Gemini,Mistral,0.28,25.0,0.8457,Calculado,1.0,Não
+Gemini,DeepSeek,1.89,15.0,0.2324,Calculado,0.9297,Não
+Gemini,GPT,4.0,7.0,0.0371,Calculado,0.2969,Não
+Mistral,DeepSeek,1.6,21.0,0.5566,Calculado,1.0,Não
+Mistral,GPT,3.71,2.0,0.0059,Calculado,0.0527,Não
+DeepSeek,GPT,2.11,20.5,0.5078,Calculado,1.0,Não

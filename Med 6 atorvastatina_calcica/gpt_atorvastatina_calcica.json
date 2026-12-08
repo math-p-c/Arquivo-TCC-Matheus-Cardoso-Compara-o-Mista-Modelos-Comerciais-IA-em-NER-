@@ -1,0 +1,1416 @@
+{
+  "entidades": [
+    {
+      "entidade": "atorvastatina cálcica",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Nova Química Farmacêutica S/A",
+      "categoria": "ORGANIZACAO"
+    },
+    {
+      "entidade": "Comprimido revestido",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "10mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "20mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "40mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "80mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "medicamento genérico",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Lei n° 9.787 , de 1999",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "10 mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "20 mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "40 mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "80 mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "20",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "30",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "40",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "60",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "90",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "100",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "300",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "450",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "500",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "Embalagem Hospitalar",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Embalagem Fracionável",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "USO ORAL",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "USO ADULTO E PEDIÁTRICO",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "ACIMA DE 10 ANOS DE IDADE",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "USO ADULTO",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "atorvastatina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "excipiente q.s .",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "1",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "com . rev .",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "celulose microcristalina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "lactose monoidratada",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "crospovidona",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dióxido de silício",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "butil-hidroxitolueno",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "estearilfumarato de sódio",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "hipromelose",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "macrogol",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "álcool polivinílico",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dióxido de titânio",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "talco",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "lecitina de soja",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "goma xantana",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "hipercolesterolemia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "colesterol",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "sangue",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "hipertrigliceridemia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "HDL",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "hipercolesterolemias de transmissão genética/familiar",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "familiar homozigótica",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "disbetalipoproteinemia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dieta",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "prevenção secundária",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "síndrome coronária aguda",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "músculo cardíaco",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "vasos sanguíneos",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "coração",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "pacientes",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "doença cardiovascular",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dislipidemia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "tabagismo",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "hipertensão",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "diabetes",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "história familiar de doença cardíaca precoce",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "doença cardíaca",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "coronariana",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "infarto do miocárdio não fatal",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "acidente vascular cerebral",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "derrame",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "procedimentos de revascularização",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "artérias",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "hospitalização",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "insuficiência cardíaca congestiva",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "angina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dor no peito",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "LDL-C",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "apolipoproteína B",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "VLDL-C",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "triglicérides",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "HDL-C",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "fígado",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "LDL",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "hipersensibilidade",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "fórmula",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "doença hepática",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "transaminases séricas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "enzimas do fígado",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "3 vezes",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "limite superior da normalidade",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "gravidez",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "lactação",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "amamentação",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "mulheres em idade fértil",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "medidas contraceptivas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "adolescentes",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "feto",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "menores de 10 anos de idade",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "10 anos de idade",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "médico",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "medicações",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "interação medicamentosa",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "lípides",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "metabolismo",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "enzimas hepáticas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "corrente sanguínea",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "testes de função do fígado",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "bebidas alcoólicas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "doenças hepáticas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "AVC hemorrágico",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "derrame cerebral",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dor muscular",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "alterações da sensibilidade",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "fraqueza muscular",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "mal-estar",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "febre",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Miopatia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "lesão dos músculos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "CPK",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "ciclosporina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "fibratos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "eritromicina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "niacina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "antifúngicos azólicos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "rabdomiólise",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "células musculares",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "rins",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "insuficiência renal aguda",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "infecção aguda grave",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "hipotensão",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "pressão baixa",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "cirurgia de grande porte",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "politraumatismos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "distúrbios metabólicos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "endócrinos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "eletrolíticos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "convulsões não controladas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "leite materno",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "lactentes",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "bebês",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "CYP 3A4",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "inibidores do CYP 3A4",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "indutores do CYP 3A4",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "cloridrato de diltiazem",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "cimetidina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "itraconazol",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "suco de grapefruit",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "efavirenz",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "rifampicina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "antiácidos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "colestipol",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "digoxina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "azitromicina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "contraceptivos orais",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "pílulas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "varfarina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "ácido fusídico",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Habilidade de Dirigir ou Operar Máquinas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Crianças",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "métodos contraceptivos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "cirurgião-dentista",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "temperatura ambiente",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "15",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "30ºC",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "luz",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "umidade",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Número de lote",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "datas de fabricação e validade",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "prazo de validade",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "embalagem original",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "aspecto do medicamento",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "farmacêutico",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "crianças",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "cor branca",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "oblongo",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "biconvexo",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "monossectado",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "prescrição médica",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dose",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "10 a 80 mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "dose única diária",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "qualquer hora do dia",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "alimentos",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "doses iniciais",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "doses de manutenção",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "níveis iniciais do colesterol sanguíneo",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "meta do tratamento",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "resposta do paciente",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "2 a 4 semanas",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "exames",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "ajuste da dosagem",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "Insuficiência Hepática",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "prejuízo da função do fígado",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Insuficiência Renal",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "diminuição da função dos rins",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "concentrações plasmáticas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Idosos",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "população em geral",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "segurança",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "eficácia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "objetivo do tratamento",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "telaprevir",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "tipranavir/ritonavir",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "10 mg",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "horários",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "duração do tratamento",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "12 horas",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "última dose",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "dose seguinte",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "2 doses",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "eficácia do tratamento",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dúvidas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Males",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "reações adversas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "1 %",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "Nasofaringite",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "resfriado comum",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "hiperglicemia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "glicose",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dor faringolaríngea",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "garganta",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "epistaxe",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "sangramento nasal",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "náusea",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "enjoo",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "diarreia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dispepsia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "má digestão",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "flatulência",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "estômago",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "intestinos",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "artralgia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "articulações",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "dor nas extremidades",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dor musculoesquelética",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "músculos e ossos",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "espasmos musculares",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "mialgia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "edema articular",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "alterações nas funções hepáticas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "creatina fosfoquinase sanguínea",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Pesadelo",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "visão turva",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "tinido",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "zumbido no ouvido",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "desconforto abdominal",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "eructação",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "hepatite",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "colestase",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "bile",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "urticária",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "alergia da pele",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "fadiga muscular",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "cervicalgia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "região cervical",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "células brancas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "urina",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "pacientes pediátrico",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "idade entre 10 e 17 anos",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "Infecções",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Trombocitopenia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "células de coagulação do sangue",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "plaquetas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "reações alérgicas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "anafilaxia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "ruptura do tendão",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "tendão",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "aumento de peso",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "hipoestesia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "perda ou diminuição da sensibilidade",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "amnésia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "tontura",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "disgeusia",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "paladar alterado",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "pancreatite",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "pâncreas",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "síndrome de Stevens-Johnson",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "necrólise epidérmica tóxica",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "doença cutânea",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "pele",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "angioedema",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "eritema multiforme",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "mucosas",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "rash bolhosa",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "musculatura esquelética",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "miopatia necrosante autoimune",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "miosite",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dor nas costas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "dor no peito",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "edema periférico",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "extremidades",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "fadiga",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "empresa",
+      "categoria": "ORGANIZACAO"
+    },
+    {
+      "entidade": "serviço de atendimento",
+      "categoria": "ORGANIZACAO"
+    },
+    {
+      "entidade": "superdosagem",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "tratamento sintomático",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "medidas de suporte",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "socorro médico",
+      "categoria": "ORGANIZACAO"
+    },
+    {
+      "entidade": "0800 722 6001",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "Registro M.S. nº. 1.2675.0244",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "Dr. Francisco Martins da Silva Filho",
+      "categoria": "PESSOA"
+    },
+    {
+      "entidade": "CRF - SP nº. : 23.060",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "NOVA QUÍMICA FARMACÊUTICA S/A",
+      "categoria": "ORGANIZACAO"
+    },
+    {
+      "entidade": "Av. Ceci",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "820",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "Tamboré",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "Barueri",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "SP",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "CEP 06460-120",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "CNPJ : 72.593.791/0001-11",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "INDÚSTRIA BRASILEIRA",
+      "categoria": "ORGANIZACAO"
+    },
+    {
+      "entidade": "Novamed Fabricação de Produtos Farmacêuticos Ltda",
+      "categoria": "ORGANIZACAO"
+    },
+    {
+      "entidade": "Manaus/AM",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "EMS S/A",
+      "categoria": "ORGANIZACAO"
+    },
+    {
+      "entidade": "Hortolândia - SP",
+      "categoria": "LOCAL"
+    },
+    {
+      "entidade": "VENDA SOB PRESCRIÇÃO MÉDICA",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "SAC 0800-0262274",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "www.novaquimicafarma.com.br",
+      "categoria": "ORGANIZACAO"
+    },
+    {
+      "entidade": "24/01/2017",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "10/04/2018",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "14/12/2018",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "0124320/17-9",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "0297912/18-8",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "1182466/18-2",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "10459",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "10452",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "3",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "5",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "6",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "7",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "9",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "VP/VPS",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "VP",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "VPS",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "Histórico de Alteração de Bula",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Dados da Submissão Eletrônica",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Data do Expediente",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "No . do Expediente",
+      "categoria": "VALOR"
+    },
+    {
+      "entidade": "Assunto",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "GENÉRICO",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Inclusão Inicial de Texto de Bula",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Notificação de Alteração de Texto de Bula",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Data de aprovação",
+      "categoria": "TEMPO"
+    },
+    {
+      "entidade": "Dados das alterações de bulas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Itens de bula",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Versões",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "Apresentações relacionadas",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "CARACTERÍSTICAS FARMACOLÓGICAS",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "ADVERTÊNCIAS E PRECAUÇÕES",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "INTERAÇÕES MEDICAMENTOSAS",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "CUIDADOS DE ARMAZENAMENTO DO MEDICAMENTO",
+      "categoria": "COISA"
+    },
+    {
+      "entidade": "REAÇÕES ADVERSAS",
+      "categoria": "COISA"
+    }
+  ]
+}
