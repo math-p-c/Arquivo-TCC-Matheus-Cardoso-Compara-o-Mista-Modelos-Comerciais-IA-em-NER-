@@ -11,7 +11,7 @@ Este estudo realiza uma avaliação mista (quantitativa e comportamental) de cin
 
 Além da extração estruturada (Turno 1), o protocolo avalia a capacidade das próprias interfaces de atuarem como auditoras de suas extrações ao receberem o documento XML padrão-ouro (Turno 2), confrontando suas estimativas com métricas calculadas de forma determinística.
 
-## 📂 Estrutura do Repositório
+## Estrutura do Repositório
 
 ```text
 ├── Med 1 ivermectina/                 # Subpastas individuais por medicamento (Med 1 a Med 10)
@@ -32,7 +32,7 @@ Além da extração estruturada (Turno 1), o protocolo avalia a capacidade das p
 └── README.md
 ```
 
-## ⚙️ Como Executar os Scripts
+## Como Utilizar os Scripts
 
 ### Pré-requisitos
 Certifique-se de ter o **Python 3.10+** instalado e instale as bibliotecas necessárias:
@@ -58,7 +58,7 @@ Todas as planilhas `.csv` e os gráficos `.png` serão gerados automaticamente d
 
 ---
 
-## 📊 Resumo dos Principais Resultados
+## Resumo dos Principais Resultados
 
 | Modelo | Precisão Exata | Revocação Exata | F1-Score Exato | F1-Score Parcial | Adesão Autoavaliação |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -67,9 +67,3 @@ Todas as planilhas `.csv` e os gráficos `.png` serão gerados automaticamente d
 | **Mistral** (Vibe / Fast) | 23,30% | 38,29% | 28,30% | **41,52%** | 10/10 |
 | **DeepSeek** (Chat) | 21,05% | 40,11% | 26,70% | 39,19% | 10/10 |
 | **GPT** (Web / Auto) | 16,98% | 47,12% | 24,59% | 36,87% | 1/10 (recusas) |
-
----
-
-## 📄 Licença e Uso Acadêmico
-
-Os scripts de auditoria e processamento disponibilizados neste repositório são de livre consulta para fins acadêmicos e de reprodutibilidade científica.
